@@ -1,0 +1,7 @@
+Metric,Count
+Original Records,15200
+Duplicate Records Removed,200
+Missing Departments Fixed,303
+Missing Insurance Fixed,205
+Invalid Waiting Days Removed,51
+Final Records,14950
