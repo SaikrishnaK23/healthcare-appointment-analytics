@@ -9,7 +9,7 @@ Healthcare organizations often face challenges such as appointment no-shows, une
 Healthcare providers need visibility into:
 
 * Appointment trends
-* No-show patterns
+* No-show patterns 
 * Department utilization
 * Patient demographics
 * Waiting times
@@ -25,7 +25,7 @@ The objective is to transform raw appointment data into actionable insights usin
 * MySQL
 * SQL
 * Power BI
-* Git & GitHub
+* Git
 
 ## Project Workflow
 
@@ -112,3 +112,4 @@ Add dashboard screenshots here:
 ## Author
 
 Developed as a Data Analytics portfolio project demonstrating Python, SQL, MySQL, Power BI, and business analytics skills.
+
